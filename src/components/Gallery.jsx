@@ -3,7 +3,8 @@ import { useInView } from '../hooks/useInView.js'
 
 /**
  * Gallery — o que já foi feito, para quem procura um site.
- * - O case real (projeto com `caseReal`) em destaque, com o resumo e o link.
+ * - Os clientes reais (projetos com `caseReal`) em destaque, um abaixo do outro,
+ *   com o resumo e o link; a captura alterna de lado no computador.
  * - Abaixo, "Veja um site do seu ramo": os sites modelo numa grade limpa, só a
  *   captura do site, o nome e o ramo. Filtro por ramo (`ramo` de cada projeto).
  * - Capas em `public/projects/capas/` (geradas por
@@ -13,7 +14,7 @@ import { useInView } from '../hooks/useInView.js'
  */
 export default function Gallery({ t }) {
   const featured = t.items.filter((p) => p.featured)
-  const caso = featured.find((p) => p.caseReal)
+  const casos = featured.filter((p) => p.caseReal)
   const ordem = t.filters.map((f) => f.id)
   const modelos = featured
     .filter((p) => !p.caseReal)
@@ -36,7 +37,13 @@ export default function Gallery({ t }) {
           </h2>
         </div>
 
-        {caso && <CaseReal projeto={caso} t={t} />}
+        {casos.length > 0 && (
+          <div className="flex flex-col gap-20 md:gap-28">
+            {casos.map((c, i) => (
+              <CaseReal key={c.id} projeto={c} t={t} invertido={i % 2 === 1} />
+            ))}
+          </div>
+        )}
 
         <div ref={modelosRef} className={`mt-24 md:mt-32 reveal ${modelosIn ? 'is-visible' : ''}`}>
           <div>
@@ -134,15 +141,16 @@ function usePrevia() {
   return [ligada, { onPointerEnter: ligar, onFocus: ligar }]
 }
 
-function CaseReal({ projeto, t }) {
+/** Um cliente real. `invertido` põe a captura à direita no computador, para os casos alternarem. */
+function CaseReal({ projeto, t, invertido = false }) {
   const [ref, inView] = useInView()
   const [previa, ligar] = usePrevia()
   return (
     <article
       ref={ref}
-      className={`grid grid-cols-1 items-center gap-8 lg:grid-cols-[1.45fr_1fr] lg:gap-14 reveal ${
-        inView ? 'is-visible' : ''
-      }`}
+      className={`grid grid-cols-1 items-center gap-8 lg:gap-14 reveal ${
+        invertido ? 'lg:grid-cols-[1fr_1.45fr]' : 'lg:grid-cols-[1.45fr_1fr]'
+      } ${inView ? 'is-visible' : ''}`}
     >
       <a
         href={projeto.href}
@@ -150,7 +158,7 @@ function CaseReal({ projeto, t }) {
         rel="noopener noreferrer"
         tabIndex={-1}
         aria-hidden="true"
-        className="cartao-site block"
+        className={`cartao-site block ${invertido ? 'lg:order-2' : ''}`}
         {...ligar}
       >
         <Tela id={projeto.id} rolar={previa} sizes="(max-width: 1024px) 100vw, 620px" />

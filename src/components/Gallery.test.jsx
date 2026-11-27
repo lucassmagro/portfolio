@@ -64,6 +64,22 @@ describe('Gallery', () => {
     expect(screen.queryByText('Estudo')).not.toBeInTheDocument()
   })
 
+  it('mostra todos os clientes reais, não só o primeiro', () => {
+    const vet = {
+      id: 'vet',
+      featured: true,
+      caseReal: true,
+      title: 'Vet',
+      sector: 'Cursos',
+      brief: 'Outro resumo.',
+      href: 'https://vet.exemplo/',
+    }
+    render(<Gallery t={{ ...t, items: [...t.items, vet] }} />)
+    expect(screen.getByRole('heading', { name: 'MG' })).toBeInTheDocument()
+    expect(screen.getByRole('heading', { name: 'Vet' })).toBeInTheDocument()
+    expect(screen.getAllByRole('link', { name: /Ver o site no ar/ })).toHaveLength(2)
+  })
+
   it('só oferece filtros de ramos que têm site, e filtra ao tocar', () => {
     render(<Gallery t={t} />)
     // "Comércio" não tem nenhum modelo, então não vira botão

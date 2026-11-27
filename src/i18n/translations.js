@@ -11,12 +11,8 @@ export const translations = {
       tag: 'Design UI/UX e Dados · Estudante de Sistemas de Informação',
       title: 'Sites profissionais que transformam visitas em clientes',
       intro:
-        'Feitos sob medida para o seu negócio: bonitos no celular, rápidos de abrir e com contato direto no seu WhatsApp. Prontos em até 7 dias úteis, e você fala direto comigo, sem agência no meio.',
-      proof: [
-        'Cliente real: MG Incorporações',
-        'Entrega em até 7 dias úteis',
-        'R$ 500 · preço de lançamento',
-      ],
+        'Feitos sob medida para o seu negócio: bonitos no celular, rápidos de abrir e com contato direto no seu WhatsApp. E você fala direto comigo, sem agência no meio.',
+      proof: ['Clientes reais: MG Incorporações e VetLearning', 'Atendimento direto comigo'],
       ctaClient: 'Quero meu site',
       marker: 'Brasil',
       ctaWork: 'Ver trabalhos',
@@ -66,13 +62,11 @@ export const translations = {
       stepsTitle: 'Como funciona',
       steps: [
         { title: 'Você me conta', text: 'O que vende, para quem, fotos e logo, pelo WhatsApp.' },
-        { title: 'Eu monto', text: 'O site fica pronto em até 7 dias úteis, já no ar.' },
+        { title: 'Eu monto', text: 'Desenho o site com a cara do seu negócio e coloco no ar.' },
         { title: 'A gente ajusta', text: 'Por 30 dias, mudo textos e fotos sem custo.' },
       ],
-      priceLabel: 'Preço de lançamento',
-      price: 'R$ 500',
-      priceNote: 'Pagamento único',
-      deadline: 'Entrega em até 7 dias úteis',
+      priceLabel: 'Orçamento',
+      priceNote: 'Valor e prazo combinados pelo WhatsApp, de acordo com o seu negócio.',
       priceIncludes: [
         'Domínio e hospedagem no 1º ano',
         '30 dias de ajustes depois de publicar',
@@ -104,11 +98,7 @@ export const translations = {
       title: 'Perguntas frequentes',
       items: [
         {
-          q: 'Quanto tempo leva para o meu site ficar pronto?',
-          a: 'Até 7 dias úteis, contados a partir do momento em que você me manda as informações do negócio: o que você faz, contatos, fotos e logo.',
-        },
-        {
-          q: 'O que está incluído nos R$ 500?',
+          q: 'O que está incluído no site?',
           a: 'O site completo com a identidade do seu negócio, botões para o seu WhatsApp, configuração para o Google, domínio e hospedagem no primeiro ano e 30 dias de ajustes depois de publicar.',
         },
         {
@@ -139,7 +129,6 @@ export const translations = {
       stack: 'Como eu trabalho',
       tools: [
         'Atendimento direto comigo',
-        'Entrega em até 7 dias úteis',
         'Feito primeiro para o celular',
         'Ajustes depois de publicar',
       ],
@@ -162,9 +151,16 @@ export const translations = {
       sections: {
         experience: [
           {
+            company: 'FlexSmart',
+            role: 'Analista de Suporte N2',
+            period: 'Out. 2026 – Presente',
+            description:
+              'Suporte técnico de segundo nível: análise e resolução dos chamados escalados pelo primeiro atendimento.',
+          },
+          {
             company: 'ATS Jornada by nstech',
             role: 'Suporte Técnico',
-            period: 'Out. 2025 – Presente',
+            period: 'Out. 2025 – Out. 2026',
             description:
               'Atuação com suporte ao cliente e centro de suporte técnico especializado.',
           },
@@ -272,6 +268,21 @@ export const translations = {
           tags: ['Imobiliária', 'Institucional', 'Cliente real'],
           href: 'https://www.mgincorporacoes.com.br/',
           customImage: 'projects/mockup-mg.webp',
+        },
+        {
+          id: 'vetlearning',
+          caseReal: true,
+          sector: 'Cursos para médicos veterinários',
+          featured: true,
+          title: 'VetLearning',
+          brief:
+            'Site para uma escola de cursos de atualização em medicina veterinária, com foco em oncologia de cães e gatos. Catálogo por área, preços e parcelamento na tela, professores do Brasil e de fora, e compra direto pela Hotmart.',
+          challenge:
+            'Mostrar cursos de especialistas para veterinários que já atuam, deixando claro o que cada curso entrega e como funciona da compra ao certificado.',
+          solution:
+            'Catálogo filtrado por área, página para cada curso, um passo a passo da compra ao certificado e WhatsApp com a mensagem pronta para tirar dúvidas.',
+          tags: ['Educação', 'Cursos online', 'Cliente real'],
+          href: 'https://vetlearning.com.br/',
         },
         {
           id: 'cafeteria',
@@ -586,14 +597,10 @@ export const translations = {
     hero: {
       tag: 'UI/UX Design & Data · Information Systems Student',
       title: 'Professional websites that turn visitors into customers',
-      proof: [
-        'Real client: MG Incorporações',
-        'Delivered within 7 business days',
-        'R$ 500 · launch price',
-      ],
+      proof: ['Real clients: MG Incorporações and VetLearning', 'You work with me directly'],
       ctaClient: 'I want my site',
       intro:
-        'Tailored to your business: great on mobile, quick to load and with direct contact on your WhatsApp. Ready within 7 business days, and you work with me directly, no agency in between.',
+        'Tailored to your business: great on mobile, quick to load and with direct contact on your WhatsApp. And you work with me directly, no agency in between.',
       marker: 'Brazil',
       ctaWork: 'View work',
       ctaContact: 'Contact',
@@ -642,13 +649,11 @@ export const translations = {
       stepsTitle: 'How it works',
       steps: [
         { title: 'You tell me', text: 'What you sell, to whom, photos and logo, over WhatsApp.' },
-        { title: 'I build it', text: 'The site is live within 7 business days.' },
+        { title: 'I build it', text: 'I design the site around your business and put it live.' },
         { title: 'We fine-tune', text: 'For 30 days I change copy and photos at no cost.' },
       ],
-      priceLabel: 'Launch price',
-      price: 'R$ 500',
-      priceNote: 'One-time payment',
-      deadline: 'Delivered within 7 business days',
+      priceLabel: 'Quote',
+      priceNote: 'Price and timeline agreed over WhatsApp, based on your business.',
       priceIncludes: [
         'Domain and hosting for the first year',
         '30 days of adjustments after launch',
@@ -680,11 +685,7 @@ export const translations = {
       title: 'Frequently asked questions',
       items: [
         {
-          q: 'How long until my website is ready?',
-          a: 'Up to 7 business days, counted from when you send me your business details: what you do, contacts, photos and logo.',
-        },
-        {
-          q: 'What does the R$ 500 include?',
+          q: 'What does the website include?',
           a: 'The complete site with your business identity, buttons to your WhatsApp, Google setup, domain and hosting for the first year and 30 days of adjustments after launch.',
         },
         {
@@ -713,12 +714,7 @@ export const translations = {
         'Interface design',
       ],
       stack: 'How I work',
-      tools: [
-        'You work with me directly',
-        'Delivered within 7 business days',
-        'Built mobile-first',
-        'Adjustments after launch',
-      ],
+      tools: ['You work with me directly', 'Built mobile-first', 'Adjustments after launch'],
       designLink: 'See design portfolio',
       resume: 'View Resume',
     },
@@ -738,9 +734,16 @@ export const translations = {
       sections: {
         experience: [
           {
+            company: 'FlexSmart',
+            role: 'Tier 2 Support Analyst',
+            period: 'Oct. 2026 – Present',
+            description:
+              'Second-level technical support: analyzing and resolving tickets escalated from first-line support.',
+          },
+          {
             company: 'ATS Jornada by nstech',
             role: 'Technical Support',
-            period: 'Oct. 2025 – Present',
+            period: 'Oct. 2025 – Oct. 2026',
             description:
               'Focused on customer success and specialized technical support center operations.',
           },
@@ -847,6 +850,21 @@ export const translations = {
           tags: ['Real Estate', 'Corporate', 'Real client'],
           href: 'https://www.mgincorporacoes.com.br/',
           customImage: 'projects/mockup-mg.webp',
+        },
+        {
+          id: 'vetlearning',
+          caseReal: true,
+          sector: 'Courses for veterinarians',
+          featured: true,
+          title: 'VetLearning',
+          brief:
+            'A site for a school of continuing-education courses in veterinary medicine, focused on canine and feline oncology. A catalog by field, prices and installments on screen, teachers from Brazil and abroad, and checkout straight through Hotmart.',
+          challenge:
+            'Present specialist-led courses to practicing vets, making clear what each course delivers and how it works from purchase to certificate.',
+          solution:
+            'A catalog filtered by field, a page for each course, a step-by-step from purchase to certificate, and WhatsApp with a ready-made message for questions.',
+          tags: ['Education', 'Online courses', 'Real client'],
+          href: 'https://vetlearning.com.br/',
         },
         {
           id: 'cafeteria',

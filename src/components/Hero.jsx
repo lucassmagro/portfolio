@@ -5,7 +5,7 @@ import { whatsappComMensagem } from '../data/site.js'
  * Hero — centralizado, voltado a quem procura um site.
  * - Assinatura com o nome (cor de acento) e título com a oferta.
  * - Dois CTAs: WhatsApp com mensagem pronta e "ver trabalhos", e logo abaixo
- *   a prova rápida (cliente real, prazo e preço).
+ *   a prova rápida (clientes reais e atendimento direto).
  * - Campo de estrelas/cometas ao fundo, somente no modo escuro.
  */
 export default function Hero({ t, mensagem }) {
@@ -50,7 +50,7 @@ export default function Hero({ t, mensagem }) {
           </a>
         </div>
 
-        {/* Prova rápida: cliente real, prazo e preço, antes de qualquer rolagem */}
+        {/* Prova rápida, antes de qualquer rolagem */}
         <ul className="mt-8 flex flex-wrap justify-center gap-x-6 gap-y-2 text-[0.85rem] text-edsecondary">
           {t.proof.map((item) => (
             <li key={item} className="flex items-center gap-2">

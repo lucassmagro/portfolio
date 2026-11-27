@@ -21,9 +21,10 @@ function Check() {
 }
 
 /**
- * OfferSection — o serviço de site para qualquer negócio, com preço.
+ * OfferSection — o serviço de site para qualquer negócio.
  * - Lista do que está incluído e passos de como funciona.
- * - Cartão de preço com CTA para o WhatsApp, mensagem já pronta.
+ * - Cartão de orçamento com CTA para o WhatsApp, mensagem já pronta. Sem preço
+ *   nem prazo fixos: tudo é combinado no orçamento.
  */
 export default function OfferSection({ t }) {
   const [ref, inView] = useInView()
@@ -72,14 +73,7 @@ export default function OfferSection({ t }) {
           {/* Cartão de preço */}
           <aside className="lg:col-start-2 lg:row-start-1 lg:sticky lg:top-24 rounded-ed border border-edborder bg-cream p-7 md:p-9">
             <span className="section-label">{t.priceLabel}</span>
-            <p className="mt-3 font-display text-edtext text-[3.2rem] leading-none tracking-[-0.02em]">
-              {t.price}
-            </p>
-            <p className="mt-2 text-[0.85rem] text-edsecondary">{t.priceNote}</p>
-
-            <p className="mt-6 inline-flex rounded-full border border-edborder px-3 py-1 text-[0.8rem] text-edbody">
-              {t.deadline}
-            </p>
+            <p className="mt-3 text-[0.95rem] leading-[1.6] text-edbody">{t.priceNote}</p>
 
             <ul className="mt-6 space-y-2.5 border-t border-edborder pt-6">
               {t.priceIncludes.map((item) => (

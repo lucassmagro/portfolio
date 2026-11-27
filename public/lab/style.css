@@ -639,17 +639,17 @@ ol {
 }
 .topo__titulo {
   font-size: clamp(3.6rem, 10.4vw, 10.6rem);
-  /* Espaço para o acento de "ATÉ" sob a primeira linha. */
+  /* Espaço para o rótulo da cota sob a segunda linha. */
   line-height: 1.04;
 }
 .topo__prazo {
   display: block;
 }
-/* "7 dias" e o ponto final não se separam. */
+/* "medida" e o ponto final não se separam. */
 .junto {
   white-space: nowrap;
 }
-/* A cota: "7 dias" com a linha de medida embaixo e a nuvem de revisão
+/* A cota: "medida" com a linha de medida embaixo e a nuvem de revisão
    desenhada em volta na abertura da página. */
 .cota {
   position: relative;
@@ -1120,6 +1120,12 @@ ol {
 .caso .tela {
   grid-column: 1 / -1;
 }
+/* Um cliente depois do outro, separados por um traço como entre pranchas. */
+.caso + .caso {
+  margin-top: clamp(56px, 7vw, 96px);
+  padding-top: clamp(40px, 5vw, 64px);
+  border-top: 1px dashed var(--linha);
+}
 .caso__texto {
   display: grid;
   gap: 12px;
@@ -1144,6 +1150,11 @@ ol {
   padding-top: 12px;
   border-top: 1px dashed var(--linha);
   font-size: 15px;
+}
+/* Sem depoimento, o desafio e a solução ocupam a coluna ao lado do texto. */
+.caso__detalhes--lado {
+  align-self: start;
+  margin: 0;
 }
 .caso__detalhes dt {
   color: var(--revisao-texto);
@@ -1381,14 +1392,6 @@ ol {
   margin-top: 2px;
   font-weight: 400;
   color: var(--grafite);
-}
-.orcamento__total {
-  text-align: right;
-  font-family: var(--display);
-  font-weight: 800;
-  font-size: clamp(3rem, 6vw, 4.6rem);
-  line-height: 0.85;
-  white-space: nowrap;
 }
 .orcamento__nota {
   font-size: 13.5px;
@@ -1629,7 +1632,7 @@ ol {
 }
 
 /* ------------------------------------------------------------- movimento
- * Uma abertura (a cota e a nuvem de revisão se desenham sobre "7 dias"),
+ * Uma abertura (a cota e a nuvem de revisão se desenham sobre "medida"),
  * entradas curtas na rolagem, a cota entre pranchas se desenhando e o fluxo
  * na planta. Nada disso com movimento reduzido. */
 @media (prefers-reduced-motion: no-preference) {

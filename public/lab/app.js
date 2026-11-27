@@ -207,6 +207,7 @@ const revelar = [
   ".caso .tela",
   ".caso__texto",
   ".depoimento",
+  ".caso__detalhes--lado",
   ".modelos__cab",
   ".cartao",
   ".preco__cab",
@@ -242,7 +243,7 @@ const diagrama = $("[data-diagrama]");
 new IntersectionObserver(([e]) => diagrama.classList.toggle("is-ativo", e.isIntersecting)).observe(diagrama);
 
 // ----------------------------------------------------------------- marcações
-// Em volta de "7 dias", as marcações se revezam a cada 4 s. A primeira
+// Em volta de "medida", as marcações se revezam a cada 4 s. A primeira
 // se desenha 1,1 s depois de a página abrir; fora da tela, o revezamento
 // pausa.
 const formas = $$(".nuvem .forma");
